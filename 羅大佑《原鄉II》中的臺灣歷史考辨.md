@@ -1,4 +1,4 @@
-![alt](https://ts2.tc.mm.bing.net/th/id/OIP-C.r-OBCbwT7JSgJ5ucRvC5dwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3)註明：11段歌詞寫盡臺灣歷史， 此文為預防丟失而轉載入自己博客裏做的備份文章。
+![alt](https://bkimg.cdn.bcebos.com/pic/908fa0ec08fa513d50d9e8ed376d55fbb2fbd996?x-bce-process=image/format,f_auto/watermark,image_d2F0ZXIvYmFpa2UyNzI,g_7,xp_5,yp_5,P_20/resize,m_lfit,limit_1,h_1080)註明：11段歌詞寫盡臺灣歷史， 此文為預防丟失而轉載入自己博客裏做的備份文章。
 向羅大佑先生致敬！文化的力量是無窮的。 
 
 《原鄉》是羅大佑出版於1991年的壹張以臺語歌為主的專輯，其中主題歌《原鄉》分I和II兩部分，《原鄉I》較短，節奏舒緩沈郁，筆調抒情，《原鄉II》則用長篇的敘事性筆觸追溯了臺灣從原住民時代至今的歷史，節奏明快激越。由於歌詞是用臺語寫成，又涉及諸多典故，理解起來並不十分容易，姑且再來不揣淺陋梳理壹下吧。 
